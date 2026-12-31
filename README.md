@@ -172,7 +172,7 @@ Claude Code differentiates persistent project instructions (CLAUDE.md), reusable
 
 - **Full online study guide & flashcards:** [CCAR-F Study Guide on PassIT](https://passitstudy.com/en/guides/anthropic_ccar_f/)
 - **5 more explained exam questions:** [CCAR-F Free Exam Questions](https://passitstudy.com/en/certifications/anthropic_ccar_f/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free CCAR-F mock exam](https://passitstudy.com/en/demo/anthropic_ccar_f/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free CCAR-F practice exam](https://passitstudy.com/en/exam/anthropic_ccar_f/)
 - **Complete bank (1,761 explained questions, 100 flashcards, 58 cheat-sheet cards, 5 guide chapters, €2.99 one-time, no subscription):** [CCAR-F Certification Pack](https://passitstudy.com/en/certifications/anthropic_ccar_f/)
 
 ## Disclaimer
